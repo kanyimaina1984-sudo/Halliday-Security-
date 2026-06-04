@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Halliday Security System Ltd | Intelligent Security Solutions</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">HS</span><div><strong>Halliday Security System Ltd</strong><small>Your partner in intelligent security solution.</small></div></div>
+    <nav>
+      <a href="#services">Services</a><a href="#quote">Quotation</a><a href="#technicians">Technicians</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="badge">Sales • Installation • Maintenance</p>
+      <h1>Professional security systems for homes, businesses and institutions.</h1>
+      <p>We specialize in CCTV, access control, alarms, electric fencing, automatic gates, video intercoms and fire safety systems.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://wa.me/254725589964?text=Hello%20Halliday%20Security%2C%20I%20need%20a%20quotation" target="_blank">WhatsApp Us</a>
+        <a class="btn" href="#quote">Request Quotation</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Fast Contact</h3>
+      <p><b>Phone:</b> 0725589964 / 0721330589</p>
+      <p><b>Email:</b> kanyimaina1984@gmail.com</p>
+      <p><b>Location:</b> Best Lady Centre, Ground Floor, Room 22, Ronald Ngala Street, Nairobi</p>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <h2>Our Services</h2>
+    <div class="grid cards"><article><h3>Access control</h3><p>Supply, installation, maintenance and support by qualified technicians.</p></article><article><h3>Intruder & fire alarm systems</h3><p>Supply, installation, maintenance and support by qualified technicians.</p></article><article><h3>CCTV installation and maintenance</h3><p>Supply, installation, maintenance and support by qualified technicians.</p></article><article><h3>Automatic gates and gate automation</h3><p>Supply, installation, maintenance and support by qualified technicians.</p></article><article><h3>Video intercom systems</h3><p>Supply, installation, maintenance and support by qualified technicians.</p></article><article><h3>Fire extinguishers</h3><p>Supply, installation, maintenance and support by qualified technicians.</p></article><article><h3>Fire suppression systems</h3><p>Supply, installation, maintenance and support by qualified technicians.</p></article><article><h3>Fire system audit</h3><p>Supply, installation, maintenance and support by qualified technicians.</p></article><article><h3>Risk analysis and risk evaluation</h3><p>Supply, installation, maintenance and support by qualified technicians.</p></article><article><h3>Electric fences and accessories</h3><p>Supply, installation, maintenance and support by qualified technicians.</p></article><article><h3>Vehicular barriers</h3><p>Supply, installation, maintenance and support by qualified technicians.</p></article></div>
+  </section>
+
+  <section class="section dark">
+    <h2>Products & Accessories</h2>
+    <div class="product-list"><span>F18</span><span>CCTV Enforcer</span><span>Transformers</span><span>PSU 1 Amp / 3 Amp / 5 Amp</span><span>HT Wire</span><span>Razor Wire</span><span>W Post / S Post</span><span>Energizer 630</span><span>Under gate cable</span><span>W Insulators</span><span>Strainer Insulators</span><span>Warning signs</span><span>Siren</span><span>Strobe</span><span>4/6/8/12 Core Alarm Cable</span><span>Fire Cable 1.1mm / 1.5mm</span><span>RG59</span><span>Cat 6</span><span>Long MC 30mm</span><span>Vibration sensor</span><span>Motion sensor</span><span>Smoke detectors</span><span>Fire detectors</span><span>DSC / DSC Neo Panels</span><span>Lightsys Risco</span><span>IDS</span><span>Secolink</span><span>Panic buttons</span><span>Remote button</span><span>Dip switch / code hopping receivers</span><span>7AH / 9AH / 18AH batteries</span><span>Transmitter box</span><span>Roller shutter MCC</span><span>Clips 4mm-12mm</span><span>Super glue</span><span>Tape</span></div>
+  </section>
+
+  <section id="quote" class="section quote-section">
+    <div>
+      <h2>Customer Request for Quotation</h2>
+      <p>Fill in customer details, choose services/items, add technician name and generate a quotation message you can send by WhatsApp or email.</p>
+      <form id="quoteForm" class="form">
+        <label>Customer Name <input id="customerName" required placeholder="e.g. John Mwangi"></label>
+        <label>Phone Number <input id="customerPhone" required placeholder="e.g. 07XXXXXXXX"></label>
+        <label>Email <input id="customerEmail" type="email" placeholder="customer@email.com"></label>
+        <label>Site Location <input id="siteLocation" placeholder="Estate / Building / Town"></label>
+        <label>Technician Name <input id="technicianName" placeholder="Assigned technician"></label>
+        <label>Service Needed
+          <select id="serviceNeeded"><option>Access control</option><option>Intruder & fire alarm systems</option><option>CCTV installation and maintenance</option><option>Automatic gates and gate automation</option><option>Video intercom systems</option><option>Fire extinguishers</option><option>Fire suppression systems</option><option>Fire system audit</option><option>Risk analysis and risk evaluation</option><option>Electric fences and accessories</option><option>Vehicular barriers</option></select>
+        </label>
+        <label>Items / Description <textarea id="items" placeholder="Example: 4 CCTV cameras, DVR, power supply, cables, installation"></textarea></label>
+        <label>Estimated Amount KSh <input id="amount" type="number" min="0" placeholder="e.g. 45000"></label>
+        <button type="submit" class="btn primary">Generate Quotation</button>
+      </form>
+    </div>
+    <aside class="quotation-output">
+      <h3>Generated Quotation</h3>
+      <pre id="quotationText">Your quotation will appear here...</pre>
+      <div class="actions wrap">
+        <button class="btn" onclick="copyQuote()">Copy</button>
+        <button class="btn" onclick="printQuote()">Print / Save PDF</button>
+        <a id="sendWhatsApp" class="btn whatsapp" target="_blank">Send WhatsApp</a>
+        <a id="sendEmail" class="btn email">Send Email</a>
+      </div>
+    </aside>
+  </section>
+
+  <section id="technicians" class="section">
+    <h2>Technician Jobs Tab</h2>
+    <p>Add available jobs for technicians. The jobs are saved in the browser using local storage.</p>
+    <div class="tech-layout">
+      <form id="jobForm" class="form mini">
+        <label>Job Title <input id="jobTitle" placeholder="CCTV installation" required></label>
+        <label>Location <input id="jobLocation" placeholder="Nairobi CBD" required></label>
+        <label>Technician <input id="jobTech" placeholder="Technician name"></label>
+        <label>Status <select id="jobStatus"><option>Available</option><option>Assigned</option><option>In Progress</option><option>Completed</option></select></label>
+        <label>Job Notes <textarea id="jobNotes" placeholder="Customer details, materials, appointment time"></textarea></label>
+        <button class="btn primary" type="submit">Add Job</button>
+      </form>
+      <div class="job-board"><h3>Available Jobs</h3><div id="jobsList"></div></div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <h2>Contact & Chat</h2>
+    <div class="contact-grid">
+      <a href="tel:0725589964" class="contact-card">Call: 0725589964</a>
+      <a href="sms:0725589964" class="contact-card">SMS / Message</a>
+      <a href="mailto:kanyimaina1984@gmail.com" class="contact-card">Email: kanyimaina1984@gmail.com</a>
+      <a target="_blank" href="https://wa.me/254725589964" class="contact-card">WhatsApp: 0725589964</a>
+      <a target="_blank" href="https://t.me/+254725589964" class="contact-card">Telegram Chat</a>
+    </div>
+  </section>
+
+  <button id="chatToggle" class="chat-toggle">Chat</button>
+  <div id="chatBox" class="chat-box hidden">
+    <div class="chat-head">Halliday Chat <button onclick="toggleChat()">×</button></div>
+    <div class="chat-body" id="chatBody"><p><b>Halliday:</b> Hello, how can we help you today?</p></div>
+    <div class="chat-send"><input id="chatInput" placeholder="Type your message..."><button onclick="sendChat()">Send</button></div>
+    <small>For live reply, use WhatsApp or Telegram.</small>
+  </div>
+
+  <footer><p>© <span id="year"></span> Halliday Security System Ltd • P.O. Box 18217-00100 Nairobi • Your partner in intelligent security solution.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
